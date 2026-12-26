@@ -67,3 +67,7 @@ The skill runs four steps in sequence, in a single session:
       SKILL.md    # The STORM skill definition
 README.md
 ```
+
+## Contributing
+
+The default branch is `main`. Run the [contribution checks](CONTRIBUTING.md) when changing the skill. Keep generated research in the ignored `storm_output/` directory and review every citation before sharing a report. See [security reporting](SECURITY.md) for sensitive issues.
