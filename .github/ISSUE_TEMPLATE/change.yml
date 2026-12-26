@@ -1,0 +1,25 @@
+name: Change request
+description: Describe one outcome and how to verify it.
+body:
+  - type: markdown
+    attributes:
+      value: "Keep credentials, personal information and private data out of the issue."
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What should change?
+      description: "Describe the current behavior, the affected user and the intended outcome."
+    validations:
+      required: true
+  - type: textarea
+    id: boundary
+    attributes:
+      label: Scope
+      description: "Which part of the research workflow changes? What stays the same?"
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance checks
+      description: "Provide a public example and the expected behavior. Omit private source material."
+    validations:
+      required: true
