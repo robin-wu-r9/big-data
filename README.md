@@ -1,8 +1,10 @@
-# big-data
+# STORM Research Skill
 
 This repository hosts a custom [Claude Code](https://claude.com/claude-code) skill:
 **STORM**, a deep-research workflow that produces long-form, well-cited reference
 reports on any topic.
+
+**Research and experiments** · [Agent guide](AGENTS.md) · [Checks](.github/workflows/security.yml)
 
 ## The STORM skill
 
